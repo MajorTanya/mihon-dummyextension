@@ -82,7 +82,7 @@ jobs:
       - name: Create repo artifact
         run: |
           cd main
-          pip install protobuf
+          pip install -U "protobuf>=5"
           python ./.github/scripts/create-repo.py
 
       - name: Checkout repo branch
