@@ -22,6 +22,9 @@
         <meta-data
             android:name="tachiyomix.extensionLib"
             android:value="1.6" />
+        <meta-data
+            android:name"tachiyomix.name"
+            android:value="DummyExtension" />
 
     </application>
 
